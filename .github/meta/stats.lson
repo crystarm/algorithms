@@ -8,17 +8,17 @@
   "timus": {
     "author_id": 404938,
     "profile_url": "https://acm.timus.ru/author.aspx?id=404938",
-    "rank_by_rating": 816,
-    "rank_by_rating_total": 172122,
+    "rank_by_rating": 830,
+    "rank_by_rating_total": 172160,
     "rank_by_rating_pct": 0.5,
-    "rank_by_rating_text": "816 of 172122 (top 0.5%)"
+    "rank_by_rating_text": "830 of 172160 (top 0.5%)"
   },
   "acmp": {
     "author_id": 541249,
     "profile_url": "https://acmp.ru/index.asp?main=user&id=541249",
-    "rank_by_rating": 5320,
-    "rank_by_rating_total": 316008,
+    "rank_by_rating": 5328,
+    "rank_by_rating_total": 316453,
     "rank_by_rating_pct": 1.7,
-    "rank_by_rating_text": "5320 of 316008 (top 1.7%)"
+    "rank_by_rating_text": "5328 of 316453 (top 1.7%)"
   }
 }
